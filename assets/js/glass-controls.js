@@ -1,6 +1,6 @@
 (function () {
     var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-    var controls = document.querySelectorAll(".publication-resource, .publication-venue-card, .news-disclosure-trigger, .author__urls_sm a, .author__urls a, .greedy-nav > button, .greedy-nav a, .back-to-top, .avatar-glass");
+    var controls = document.querySelectorAll(".publication-resource, .publication-venue-card, .author__urls_sm a, .author__urls a, .greedy-nav > button, .greedy-nav a, .back-to-top, .avatar-glass");
     var states = [];
     var moving = [];
     var frame = null;
