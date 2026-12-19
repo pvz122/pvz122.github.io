@@ -9,7 +9,8 @@ for source in \
     images/logo-uwaterloo.png \
     images/logo-ucas.png \
     images/logo-whu.png \
-    images/conference-logos/acm-ccs-2025.png
+    images/conference-logos/acm-ccs-2025.png \
+    images/conference-logos/icse-2027.png
 do
     stem="$(basename "$source" .png)"
     for width in 32 64 96; do
